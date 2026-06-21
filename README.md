@@ -1,3 +1,8 @@
+## 🚀 Live Demo
+
+Try the interactive dashboard here: **[catlife-ocm-demo](https://catlife-ocm-empqkdqkwrcjveknqpycni.streamlit.app/)**
+
+---
 # CatLife OCM
 
 ML models for Oxidative Coupling of Methane (OCM) with catalyst-aware features.

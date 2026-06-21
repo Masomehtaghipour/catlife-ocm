@@ -1,0 +1,3 @@
+﻿Model,R2,RMSE
+Baseline,-0.196,3.83
+Catalyst-aware,0.152,3.22
